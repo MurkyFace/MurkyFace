@@ -1,0 +1,8 @@
+streamlit>=1.31
+pandas>=2.0
+numpy>=1.25
+scipy>=1.11
+seaborn>=0.13
+matplotlib>=3.8
+biopython>=1.83
+plotly>=5.18
